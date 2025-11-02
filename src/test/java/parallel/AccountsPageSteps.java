@@ -39,6 +39,7 @@ public class AccountsPageSteps {
 
     @Then("the page headers should be:")
     public void the_page_headers_should_be(DataTable expectedHeadersTable) {
+        //datatable ---> List<String>
         List<String> expectedHeaders = expectedHeadersTable.asList();
         Assert.assertEquals(expectedHeaders, headers);
     }

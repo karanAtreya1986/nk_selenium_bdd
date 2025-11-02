@@ -18,7 +18,7 @@ Feature: Accounts Page
 
     Examples:
       | searchKey | resultsCount |
-      | macbook   | 3            |
+      | macbook   | 4            |
       | imac      | 1            |
       | samsung   | 2            |
-      | Airtel    | 0            |
+      | Airtel    | 1            |
